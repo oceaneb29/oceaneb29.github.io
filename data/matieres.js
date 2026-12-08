@@ -95,37 +95,37 @@ window.MATIERES = [
         "id": "b1",
         "name": "Introduction et bioénergétique",
         "desc": "ATP, ΔG°', ΔG, ΔG#, potentiel redox.",
-        "nbQuestions": 12
+        "nbQuestions": 17
       },
       {
         "id": "b3",
         "name": "Enzymes 1 : réaction enzymatique",
         "desc": "Michaelis-Menten, Km, inhibiteurs, allostérie.",
-        "nbQuestions": 13
+        "nbQuestions": 16
       },
       {
         "id": "b4",
         "name": "Enzymes 2 : régulation et coenzymes",
         "desc": "Réaction limitante, NAD, FAD, CoA.",
-        "nbQuestions": 12
+        "nbQuestions": 13
       },
       {
         "id": "b5",
         "name": "Glycolyse",
         "desc": "10 étapes, bilan, lactate, navettes.",
-        "nbQuestions": 13
+        "nbQuestions": 29
       },
       {
         "id": "b6",
         "name": "Cycle de l'acide citrique et chaîne respiratoire",
         "desc": "PDH, Krebs, Mitchell, 36-38 ATP.",
-        "nbQuestions": 14
+        "nbQuestions": 32
       },
       {
         "id": "b7",
         "name": "Adaptation métabolique",
         "desc": "Corps cétoniques, néoglucogenèse, jeûne.",
-        "nbQuestions": 11
+        "nbQuestions": 21
       }
     ]
   },
@@ -140,13 +140,13 @@ window.MATIERES = [
         "id": "l1",
         "name": "Lipides et métabolisme des acides gras",
         "desc": "β-oxydation, carnitine, QR, synthèse, ACC.",
-        "nbQuestions": 14
+        "nbQuestions": 20
       },
       {
         "id": "l2",
         "name": "Métabolisme des triglycérides",
         "desc": "Chylomicrons, lipoprotéines, lipases, fructose.",
-        "nbQuestions": 10
+        "nbQuestions": 18
       }
     ]
   },
