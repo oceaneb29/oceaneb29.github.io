@@ -41,3 +41,13 @@ Les schémas et cas sont générés par les scripts du dossier `site-biomed-outi
 ## Sur téléphone
 
 Ouvrir le site dans Safari ou Chrome, puis « Ajouter à l'écran d'accueil » : il s'ouvre ensuite comme une application.
+
+## Ajouts (décembre 2026)
+
+- `orders: [{id, t, title, steps, hint?, expl?}]` : exercice « remettre dans l'ordre » (les étapes sont écrites dans le bon ordre).
+- `pairs: [{id, title, items: [[gauche, droite], ...]}]` : exercice « associer les paires » (une série « notion ↔ définition » est aussi générée automatiquement).
+- `mnemo: {id_de_notion: texte}` : moyen mnémotechnique affiché sur la notion et au dos de la carte.
+- Un cas clinique porte l'étiquette « pour aller plus loin » sauf s'il a `inCours: true`.
+- `suivi.html` : objectif du jour, série, planning jusqu'aux dates d'examen, historique des examens blancs, 20 points faibles, favoris et notes, transfert de la progression (code ou fichier, fusion).
+- `examen.html?due=1` (questions et cartes à revoir), `?weak=1` (20 points faibles), `?fav=1` (favoris en cartes).
+- `sw.js` est généré par `build.mjs` : le site marche hors connexion après une première visite.

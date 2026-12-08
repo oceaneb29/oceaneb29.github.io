@@ -223,3 +223,102 @@ a.btn{text-decoration:none;display:inline-block}
 @media (max-width:600px){.fig-stage.is-svg{overflow-x:auto;-webkit-overflow-scrolling:touch}.fig-stage.is-svg svg{min-width:520px}.fig-stage.is-svg::after{content:"↔ fais glisser pour voir tout le schéma";display:block;font:12px var(--f-body);color:var(--muted);line-height:1.6;position:sticky;left:0}}
 .exam-opts + .exam-opts{margin-top:8px}
 #qbox .bars + h3,#qbox h3.theme-sub{margin-top:18px}
+
+/* ---------- Suivi, outils de notion, exercices, concentration, impression ---------- */
+.linkbtn{background:none;border:0;padding:2px 4px;cursor:pointer;font-size:16px;color:var(--ink);border-radius:6px;line-height:1}
+.linkbtn:hover{background:var(--code-bg)}
+.linkbtn[data-on]{background:var(--accent-soft)}
+.card-head{display:flex;align-items:flex-start;gap:8px}
+.card-head h3{flex:1}
+.card-tools{display:flex;gap:2px;flex-shrink:0}
+.card .fav[aria-pressed="true"]{color:#d99a00}
+.card .mnemo{margin:6px 0 0;font-size:14px;padding:8px 10px;border-radius:6px;background:var(--code-bg)}
+.hidden-def .mnemo{display:none}
+.mynote{margin-top:8px}
+.mynote textarea{width:100%;font:14px var(--f-body);border:1px dashed var(--line);border-radius:6px;padding:6px 8px;background:var(--bg);color:var(--ink);resize:vertical}
+.tag.hc{background:var(--code-bg);color:var(--muted);font-size:10px;margin-left:4px;vertical-align:1px}
+.fiche-link{margin:8px 0 0;font-weight:600}
+.today-top{display:flex;justify-content:space-between;gap:14px;align-items:center}
+.goal{display:flex;flex-direction:column;align-items:center;gap:2px;flex-shrink:0}
+.goal small{color:var(--muted);font-size:12px;white-space:nowrap}
+.ring{--p:0;width:58px;height:58px;border-radius:50%;background:conic-gradient(var(--accent) calc(var(--p)*1%),var(--code-bg) 0);display:grid;place-items:center}
+.ring span{width:44px;height:44px;border-radius:50%;background:var(--surface);display:grid;place-items:center;font:700 12px var(--f-body);font-variant-numeric:tabular-nums}
+.plan-line{margin:8px 0 0;font-size:14px}
+.actions .sp,.toolbar .sp{flex:1}
+
+/* Graphiques du suivi */
+.chart{width:100%;height:auto;display:block;margin:10px 0 4px;overflow:visible}
+.chart .b14{fill:color-mix(in srgb,var(--accent) 45%,transparent)}
+.chart .b14ok{fill:var(--accent)}
+.chart .ax{font:11px var(--f-body);fill:var(--muted)}
+.chart .base{stroke:var(--line)}
+.chart .grid{stroke:var(--line);stroke-dasharray:2 4}
+.chart .goal-line{stroke:var(--muted);stroke-dasharray:4 4}
+.chart .line{fill:none;stroke:var(--accent);stroke-width:2;stroke-linejoin:round}
+.chart .dot{fill:var(--accent);stroke:var(--surface);stroke-width:2}
+.chart .hit{fill:transparent}
+.chart g:hover .dot{r:6}
+.chart g:hover path{filter:brightness(1.1)}
+ul.hist,ul.links{list-style:none;padding:0;margin:8px 0}
+ul.hist li{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-top:1px solid var(--line);font-size:14px}
+ul.links li{padding:6px 0;border-top:1px solid var(--line);font-size:15px}
+ul.links.notes li{white-space:pre-wrap}
+ol.weak{padding-left:22px;font-size:15px}
+ol.weak li{margin-bottom:6px}
+.dates input[type=date]{font:14px var(--f-body);padding:4px 6px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+details.plan{margin-top:10px;border:1px solid var(--line);border-radius:10px;padding:8px 12px}
+details.plan summary{cursor:pointer}
+ol.cal{list-style:none;padding:0;margin:8px 0 0}
+ol.cal li{display:grid;grid-template-columns:8.5rem 1fr;gap:8px;padding:5px 0;border-top:1px solid var(--line);font-size:14px}
+ol.cal li.now{background:var(--accent-soft);border-radius:6px;padding-left:6px}
+ol.cal .d{color:var(--muted);text-transform:capitalize}
+#goalSel{font:inherit;padding:2px 4px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+#transfert textarea{width:100%;font:12px ui-monospace,monospace;border:1px solid var(--line);border-radius:8px;padding:8px;background:var(--bg);color:var(--ink);margin-top:8px}
+
+/* Exercices */
+ol.blank-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:6px 16px;padding-left:26px;margin:12px 0}
+ol.blank-list input{width:100%;font:15px var(--f-body);padding:6px 8px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+ol.blank-list li.ok input{border-color:var(--ok);background:var(--ok-soft)}
+ol.blank-list li.ko input{border-color:var(--bad);background:var(--bad-soft)}
+ol.blank-list .fb{display:block;font-size:13px;color:var(--muted);min-height:0}
+ol.blank-list li.ko .fb{color:var(--bad)}
+.tf-prop{font-size:18px;font-weight:600;padding:14px 16px;border-radius:10px;background:var(--bg);border:2px solid var(--line);margin:8px 0 14px;transition:background .15s}
+.tf-prop.good{background:var(--ok-soft);border-color:var(--ok)}
+.tf-prop.bad{background:var(--bad-soft);border-color:var(--bad)}
+.tf-btns{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tf-btns .btn{padding:16px;font-size:18px}
+.btn.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.bad{background:var(--bad);border-color:var(--bad);color:#fff}
+.tf-errs li{margin-bottom:8px}
+ol.ord-picked{padding-left:26px;display:grid;gap:6px;margin:10px 0}
+ol.ord-picked .choice{width:100%}
+.ord-slot{color:var(--muted);font-size:14px;border:1px dashed var(--line);border-radius:10px;padding:10px 12px;list-style-position:inside}
+.ord-pool{display:grid;gap:6px;margin:12px 0;padding-top:10px;border-top:1px dashed var(--line)}
+.pairs{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:10px;margin-top:10px}
+.pcol{display:grid;gap:8px;align-content:start}
+.pcol .choice{font-size:14px}
+@media (max-width:520px){.pcol .choice{font-size:13px;padding:8px 9px}}
+
+/* Mode concentration */
+body.focus .topbar,body.focus header.hero,body.focus nav.tabs,body.focus #view-apprendre > .toolbar,body.focus footer.foot{display:none}
+body.focus #cards > *{display:none}
+body.focus #cards > .f-cur{display:block;font-size:18px}
+body.focus .wrap{max-width:760px;padding-top:28px;padding-bottom:110px}
+.focus-bar{position:fixed;left:50%;bottom:max(16px,env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;gap:10px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:8px 12px;box-shadow:0 6px 24px rgba(0,0,0,.15);z-index:60;font-size:14px;max-width:calc(100vw - 24px)}
+.focus-bar #fPos{color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:50vw}
+
+/* Impression : la fiche du chapitre, en clair */
+@media print{
+  :root:root{--bg:#fff!important;--surface:#fff!important;--ink:#000!important;--muted:#444!important;--line:#bbb!important;--accent:#0f7c74!important;--accent-soft:#e8f4f2!important;--code-bg:#eee!important;--warn-soft:#f7efe0!important;--ok-soft:#eaf5ee!important;--bad-soft:#f9e7e7!important;color-scheme:light}
+  body{font-size:11pt;background:#fff}
+  .topbar,nav.tabs,.toolbar,footer.foot,#cReport,.card-tools,.reveal,.mynote:has(textarea:placeholder-shown),.focus-bar,#view-cartes,#view-interro,#view-exos,#view-bilan,.legend .btn,.fig-hint{display:none!important}
+  #view-apprendre{display:block!important}
+  .wrap{max-width:none;padding:0}
+  .card,figure.fig,.tablewrap{break-inside:avoid;border-color:#ccc}
+  h2.theme-title{break-after:avoid;margin-top:14pt}
+  .fig-stage.is-svg{overflow:visible!important}
+  .fig-stage svg{min-width:0!important;max-width:100%}
+  a{color:inherit;text-decoration:none}
+  .fig-stage.is-svg::after{display:none!important}
+}
+.focus-bar[hidden]{display:none}

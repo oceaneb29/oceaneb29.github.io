@@ -13,7 +13,7 @@
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body data-page="chapitre">
-<div class="topbar"><div class="topbar-in"><nav class="crumbs" aria-label="Fil d’Ariane"><a href="index.html">🩺 Révisions</a><span>›</span><a id="crumbM" href="#"></a></nav><span class="sp"></span><button class="icon-btn" id="themeBtn" type="button"></button></div></div>
+<div class="topbar"><div class="topbar-in"><nav class="crumbs" aria-label="Fil d’Ariane"><a href="index.html">🩺 Révisions</a><span>›</span><a id="crumbM" href="#"></a></nav><span class="sp"></span><a class="icon-btn" href="suivi.html" title="Mon suivi">📊</a><button class="icon-btn" id="themeBtn" type="button"></button></div></div>
 <main class="wrap" id="main">
   <header class="hero">
     <span class="eyebrow" id="cEyebrow"></span>
@@ -26,11 +26,12 @@
     <button role="tab" aria-selected="true" data-view="apprendre">Apprendre</button>
     <button role="tab" aria-selected="false" data-view="cartes">Cartes</button>
     <button role="tab" aria-selected="false" data-view="interro">S'interroger</button>
+    <button role="tab" aria-selected="false" data-view="exos">Exercices</button>
     <button role="tab" aria-selected="false" data-view="bilan">Bilan</button>
   </nav>
   <section id="view-apprendre">
     <div class="toolbar" id="filters"></div>
-    <div class="toolbar"><label class="toggle"><input type="checkbox" id="hideDefs"> Mode mémoire : cacher les réponses</label></div>
+    <div class="toolbar"><label class="toggle"><input type="checkbox" id="hideDefs"> Mode mémoire : cacher les réponses</label><span class="sp"></span><button class="btn ghost mini" id="focusBtn" type="button" title="Cacher tout le reste, une notion à la fois">🧘 Concentration</button><button class="btn ghost mini" id="printBtn" type="button" title="Imprimer ou enregistrer en PDF">🖨️ Fiche imprimable</button></div>
     <div id="cards"></div>
   </section>
   <section id="view-cartes" hidden><div id="flashbox"></div></section>
@@ -38,8 +39,13 @@
     <div class="toolbar" id="qmodes"></div>
     <div class="qbox" id="qbox"></div>
   </section>
+  <section id="view-exos" hidden>
+    <div class="toolbar" id="xmodes"></div>
+    <div class="qbox" id="xbox"></div>
+  </section>
   <section id="view-bilan" hidden><div id="bilan"></div></section>
 </main>
+<div class="focus-bar" id="focusBar" hidden><button class="btn ghost mini" id="fPrev">←</button><span id="fPos"></span><button class="btn ghost mini" id="fNext">→</button><button class="btn mini" id="fExit">Quitter</button></div>
 <footer class="foot">Fiches et quiz rédigés à partir des cours. Ta progression reste sur cet appareil.</footer>
 <script src="data/matieres.js"></script>
 <script src="assets/app.js"></script>

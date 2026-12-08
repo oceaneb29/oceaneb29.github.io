@@ -56,7 +56,7 @@ window.MATIERES = [
         "id": "h7",
         "name": "Transport et triage dans la voie de sécrétion",
         "desc": "BiP, KDEL, modèles du Golgi.",
-        "nbQuestions": 11
+        "nbQuestions": 17
       },
       {
         "id": "h8",
@@ -68,7 +68,7 @@ window.MATIERES = [
         "id": "h10",
         "name": "Le cytosquelette",
         "desc": "Microtubules, actine, filaments intermédiaires.",
-        "nbQuestions": 14
+        "nbQuestions": 21
       },
       {
         "id": "h12",
@@ -185,7 +185,7 @@ window.MATIERES = [
         "id": "m6",
         "name": "Mycologie",
         "desc": "Levures, moisissures, mycoses, antifongiques.",
-        "nbQuestions": 14
+        "nbQuestions": 20
       }
     ]
   },
@@ -206,7 +206,7 @@ window.MATIERES = [
         "id": "tc",
         "name": "Tissus conjonctifs",
         "desc": "Lâche, dense, adipeux, cartilage et os en bref.",
-        "nbQuestions": 11
+        "nbQuestions": 15
       },
       {
         "id": "os",
@@ -245,13 +245,13 @@ window.MATIERES = [
         "id": "epi",
         "name": "Tissu épithélial",
         "desc": "Polarité, lame basale, cellules souches, carcinome.",
-        "nbQuestions": 13
+        "nbQuestions": 19
       },
       {
         "id": "conj",
         "name": "Tissu conjonctif",
         "desc": "Collagène, élastine, protéoglycanes, fibrose.",
-        "nbQuestions": 13
+        "nbQuestions": 18
       },
       {
         "id": "muscle",
@@ -272,7 +272,7 @@ window.MATIERES = [
         "id": "a1",
         "name": "Structure de l'ADN",
         "desc": "Expériences clés, double hélice, génome humain.",
-        "nbQuestions": 13
+        "nbQuestions": 18
       },
       {
         "id": "a2",
@@ -284,7 +284,7 @@ window.MATIERES = [
         "id": "a3",
         "name": "Variabilité et ingénierie",
         "desc": "Mutations, réparation, V(D)J, CRISPR.",
-        "nbQuestions": 16
+        "nbQuestions": 22
       },
       {
         "id": "v4",
@@ -302,7 +302,7 @@ window.MATIERES = [
         "id": "v6",
         "name": "Maturation et régulation",
         "desc": "Coiffe, poly(A), épissage, export, microARN.",
-        "nbQuestions": 15
+        "nbQuestions": 22
       },
       {
         "id": "h7",
@@ -320,7 +320,7 @@ window.MATIERES = [
         "id": "h9",
         "name": "Repliement et fonction",
         "desc": "Chaperons, protéasome, allostérie.",
-        "nbQuestions": 13
+        "nbQuestions": 19
       }
     ]
   },
@@ -341,7 +341,7 @@ window.MATIERES = [
         "id": "ms",
         "name": "Thorax et membre supérieur",
         "desc": "Côtes, sternum, épaule, coude, main.",
-        "nbQuestions": 14
+        "nbQuestions": 22
       },
       {
         "id": "mi",
@@ -353,19 +353,34 @@ window.MATIERES = [
         "id": "cou",
         "name": "Le cou",
         "desc": "Pharynx, larynx, thyroïde, scalènes, atlas-axis.",
-        "nbQuestions": 15
+        "nbQuestions": 24
       },
       {
         "id": "tete1",
         "name": "Tête : os, base du crâne, mastication",
         "desc": "22 os, foramens, nerfs crâniens, ATM.",
-        "nbQuestions": 14
+        "nbQuestions": 23
       },
       {
         "id": "tete2",
         "name": "Tête : organes",
         "desc": "Bouche, nez, sinus, œil, oreille.",
-        "nbQuestions": 15
+        "nbQuestions": 22
+      }
+    ]
+  },
+  {
+    "id": "transversal",
+    "name": "Questions de liaison",
+    "emoji": "🔗",
+    "color": "#7a5bd6",
+    "desc": "Questions qui relient plusieurs matières : énergie, membranes, signaux, gènes, tissus.",
+    "chapitres": [
+      {
+        "id": "liens",
+        "name": "Relier les matières",
+        "desc": "24 questions transversales, avec les chapitres concernés.",
+        "nbQuestions": 24
       }
     ]
   }
