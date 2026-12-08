@@ -454,6 +454,57 @@ window.MATIERES = [
     ]
   },
   {
+    "id": "mecadev",
+    "name": "Mécanismes du développement",
+    "emoji": "🌱",
+    "color": "#4c51bf",
+    "desc": "Embryologie des 8 premières semaines : principes, fécondation, gastrulation, formation de l'embryon, ébauches, face et membres (Pr G. Andrey).",
+    "chapitres": [
+      {
+        "id": "md1",
+        "name": "Principes fondamentaux I",
+        "desc": "Croissance, différenciation, morphogenèse, modèles, EMT, champs morphogénétiques.",
+        "nbQuestions": 15
+      },
+      {
+        "id": "md2",
+        "name": "Principes fondamentaux II",
+        "desc": "Potentiel cellulaire, épigénome, Hox, évolution des formes, régénération.",
+        "nbQuestions": 17
+      },
+      {
+        "id": "md3",
+        "name": "Fécondation et premiers clivages",
+        "desc": "Semaine 1 : fécondation, empreinte, blastocyste, ZGA, FIV, jumeaux.",
+        "nbQuestions": 24
+      },
+      {
+        "id": "md4",
+        "name": "Implantation et trilaminarité",
+        "desc": "Semaines 2-3 : implantation, annexes, gastrulation, notochorde, axes.",
+        "nbQuestions": 16
+      },
+      {
+        "id": "md5",
+        "name": "Formation de l'embryon",
+        "desc": "Semaines 3-4 : plicatures, neurulation, somites, crêtes neurales, placodes.",
+        "nbQuestions": 22
+      },
+      {
+        "id": "md6",
+        "name": "2e mois et ébauches",
+        "desc": "Sang et cœur, tube digestif, poumon, reins, œil, oreille, nez.",
+        "nbQuestions": 17
+      },
+      {
+        "id": "md7",
+        "name": "Face et membres",
+        "desc": "Proéminences, arcs pharyngés, crâne, dents, AER, ZPA, rotation.",
+        "nbQuestions": 21
+      }
+    ]
+  },
+  {
     "id": "transversal",
     "name": "Questions de liaison",
     "emoji": "🔗",
