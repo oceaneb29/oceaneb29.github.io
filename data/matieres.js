@@ -11,19 +11,19 @@ window.MATIERES = [
         "id": "tm1",
         "name": "Membrane plasmique et espaces liquidiens",
         "desc": "Règle 60-40-20, diffusion, Fick, Nernst.",
-        "nbQuestions": 11
+        "nbQuestions": 16
       },
       {
         "id": "tm2",
         "name": "Canaux ioniques",
         "desc": "Sélectivité, activation, loi d'Ohm, potentiel de repos et d'action.",
-        "nbQuestions": 13
+        "nbQuestions": 20
       },
       {
         "id": "tm3",
         "name": "Pompes, transporteurs et eau",
         "desc": "ATPases, GLUT, SGLT, échangeurs, osmose et aquaporines.",
-        "nbQuestions": 15
+        "nbQuestions": 17
       }
     ]
   },
@@ -38,49 +38,49 @@ window.MATIERES = [
         "id": "h1",
         "name": "Observer la cellule",
         "desc": "Microscopes, anticorps, fluorescence, GFP.",
-        "nbQuestions": 11
+        "nbQuestions": 17
       },
       {
         "id": "h3",
         "name": "Les membranes biologiques",
         "desc": "Lipides, bicouche, protéines, mosaïque fluide.",
-        "nbQuestions": 11
+        "nbQuestions": 16
       },
       {
         "id": "h5",
         "name": "Synthèse, triage et sécrétion des protéines",
         "desc": "Séquence signal, SRP, Golgi, glycosylation.",
-        "nbQuestions": 13
+        "nbQuestions": 19
       },
       {
         "id": "h7",
         "name": "Transport et triage dans la voie de sécrétion",
         "desc": "BiP, KDEL, modèles du Golgi.",
-        "nbQuestions": 10
+        "nbQuestions": 11
       },
       {
         "id": "h8",
         "name": "Endocytose et lysosomes",
         "desc": "Clathrine, récepteur au LDL, M6P.",
-        "nbQuestions": 13
+        "nbQuestions": 18
       },
       {
         "id": "h10",
         "name": "Le cytosquelette",
         "desc": "Microtubules, actine, filaments intermédiaires.",
-        "nbQuestions": 13
+        "nbQuestions": 14
       },
       {
         "id": "h12",
         "name": "Mitose et apoptose",
         "desc": "Phosphorylation, fuseau, caspases, Bcl-2.",
-        "nbQuestions": 11
+        "nbQuestions": 16
       },
       {
         "id": "h14",
         "name": "Contrôle du cycle cellulaire et cancer",
         "desc": "Cyclines, CDK, Rb, p53, oncogènes.",
-        "nbQuestions": 11
+        "nbQuestions": 12
       }
     ]
   },
@@ -167,25 +167,25 @@ window.MATIERES = [
         "id": "m3",
         "name": "Bactériologie",
         "desc": "Structure, croissance, pathogenèse, antibiotiques.",
-        "nbQuestions": 14
+        "nbQuestions": 26
       },
       {
         "id": "m4",
         "name": "Virologie",
         "desc": "Virion, Baltimore, cycle viral, antiviraux.",
-        "nbQuestions": 13
+        "nbQuestions": 14
       },
       {
         "id": "m5",
         "name": "Parasitologie",
         "desc": "Cycles, Plasmodium, Toxoplasma, évasion immunitaire.",
-        "nbQuestions": 14
+        "nbQuestions": 16
       },
       {
         "id": "m6",
         "name": "Mycologie",
         "desc": "Levures, moisissures, mycoses, antifongiques.",
-        "nbQuestions": 13
+        "nbQuestions": 14
       }
     ]
   },
@@ -200,7 +200,7 @@ window.MATIERES = [
         "id": "te",
         "name": "Tissus épithéliaux",
         "desc": "Revêtement, glandes, coupes cuir chevelu, langue, intestin.",
-        "nbQuestions": 13
+        "nbQuestions": 19
       },
       {
         "id": "tc",
@@ -212,7 +212,7 @@ window.MATIERES = [
         "id": "os",
         "name": "Cartilage et os",
         "desc": "Ossification, os lamellaire, fracture, genou.",
-        "nbQuestions": 13
+        "nbQuestions": 20
       }
     ]
   },
@@ -227,37 +227,37 @@ window.MATIERES = [
         "id": "s1",
         "name": "Modes de communication",
         "desc": "Directe, autocrine, paracrine, endocrine, NO, neurotransmetteurs.",
-        "nbQuestions": 11
+        "nbQuestions": 15
       },
       {
         "id": "s2",
         "name": "Transduction du signal",
         "desc": "GPCR, AMPc, PLC, IP3, choléra, RTK, Ras.",
-        "nbQuestions": 12
+        "nbQuestions": 19
       },
       {
         "id": "adh",
         "name": "Molécules d'adhésion",
         "desc": "Cadhérines, jonctions, connexines, intégrines.",
-        "nbQuestions": 13
+        "nbQuestions": 19
       },
       {
         "id": "epi",
         "name": "Tissu épithélial",
         "desc": "Polarité, lame basale, cellules souches, carcinome.",
-        "nbQuestions": 12
+        "nbQuestions": 13
       },
       {
         "id": "conj",
         "name": "Tissu conjonctif",
         "desc": "Collagène, élastine, protéoglycanes, fibrose.",
-        "nbQuestions": 12
+        "nbQuestions": 13
       },
       {
         "id": "muscle",
         "name": "Contraction musculaire",
         "desc": "Sarcomère, couplage, fibres, réflexe, cœur, lisse.",
-        "nbQuestions": 15
+        "nbQuestions": 24
       }
     ]
   },
@@ -278,49 +278,49 @@ window.MATIERES = [
         "id": "a2",
         "name": "Réplication de l'ADN",
         "desc": "Meselson-Stahl, fourche, Okazaki, télomères, PCR.",
-        "nbQuestions": 15
+        "nbQuestions": 21
       },
       {
         "id": "a3",
         "name": "Variabilité et ingénierie",
         "desc": "Mutations, réparation, V(D)J, CRISPR.",
-        "nbQuestions": 14
+        "nbQuestions": 16
       },
       {
         "id": "v4",
         "name": "Le génome",
         "desc": "Contenu, évolution, chromatine.",
-        "nbQuestions": 13
+        "nbQuestions": 18
       },
       {
         "id": "v5",
         "name": "ARN et transcription",
         "desc": "Types d'ARN, polymérases, promoteurs, enhancers.",
-        "nbQuestions": 14
+        "nbQuestions": 19
       },
       {
         "id": "v6",
         "name": "Maturation et régulation",
         "desc": "Coiffe, poly(A), épissage, export, microARN.",
-        "nbQuestions": 14
+        "nbQuestions": 15
       },
       {
         "id": "h7",
         "name": "La traduction",
         "desc": "Code génétique, ARNt, ribosome.",
-        "nbQuestions": 12
+        "nbQuestions": 18
       },
       {
         "id": "h8",
         "name": "Structure des protéines",
         "desc": "Acides aminés, hélices, feuillets, quaternaire.",
-        "nbQuestions": 11
+        "nbQuestions": 16
       },
       {
         "id": "h9",
         "name": "Repliement et fonction",
         "desc": "Chaperons, protéasome, allostérie.",
-        "nbQuestions": 12
+        "nbQuestions": 13
       }
     ]
   },
@@ -335,7 +335,7 @@ window.MATIERES = [
         "id": "rachis",
         "name": "Rachis et dos",
         "desc": "Vertèbres, disques, courbures, muscles du dos.",
-        "nbQuestions": 14
+        "nbQuestions": 19
       },
       {
         "id": "ms",
@@ -347,13 +347,13 @@ window.MATIERES = [
         "id": "mi",
         "name": "Bassin et membre inférieur",
         "desc": "Os coxal, hanche, genou, cheville, pied.",
-        "nbQuestions": 14
+        "nbQuestions": 22
       },
       {
         "id": "cou",
         "name": "Le cou",
         "desc": "Pharynx, larynx, thyroïde, scalènes, atlas-axis.",
-        "nbQuestions": 14
+        "nbQuestions": 15
       },
       {
         "id": "tete1",
@@ -365,7 +365,7 @@ window.MATIERES = [
         "id": "tete2",
         "name": "Tête : organes",
         "desc": "Bouche, nez, sinus, œil, oreille.",
-        "nbQuestions": 14
+        "nbQuestions": 15
       }
     ]
   }

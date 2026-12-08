@@ -461,11 +461,13 @@ const PRESETS={
 };
 // Répartit n questions entre les chapitres selon leur poids, sans dépasser ce que chaque chapitre contient
 function allocate(groups,n){
-  const res=new Map(groups.map(g=>[g,0])); let left=n, active=groups.filter(g=>g.w>0&&g.pool.length);
-  while(left>0 && active.length){
-    const W=active.reduce((s,g)=>s+g.w,0); let given=0;
-    active.forEach(g=>{ const want=Math.max(1,Math.round(left*g.w/W)); const k=Math.min(want,g.pool.length-res.get(g),left-given); res.set(g,res.get(g)+k); given+=k; });
-    if(!given) break; left-=given; active=active.filter(g=>res.get(g)<g.pool.length);
+  // Tirage pondéré question par question : chaque chapitre est tiré proportionnellement à son poids
+  const res=new Map(groups.map(g=>[g,0]));
+  for(let i=0;i<n;i++){
+    const act=groups.filter(g=>g.w>0 && res.get(g)<g.pool.length); if(!act.length) break;
+    let r=Math.random()*act.reduce((s,g)=>s+g.w,0), pick=act[act.length-1];
+    for(const g of act){ r-=g.w; if(r<=0){pick=g;break;} }
+    res.set(pick,res.get(pick)+1);
   }
   return res;
 }

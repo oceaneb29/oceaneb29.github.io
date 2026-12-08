@@ -1,4 +1,7 @@
 CHAPITRE({
+/*EXTRAS*/
+  cases: [{"id": "colchi", "t": "mt", "title": "Crise de goutte et anticancéreux", "text": "Un homme fait une crise de goutte et reçoit de la **colchicine**. Sa voisine, traitée pour un cancer du sein, reçoit du **paclitaxel (Taxol)**. Les deux médicaments agissent sur les **microtubules**.", "q": "Quelle est la différence entre leurs effets, et pourquoi le Taxol bloque-t-il la division des cellules cancéreuses ?", "answer": "La **colchicine** se fixe à la tubuline et **empêche la polymérisation** : les microtubules disparaissent, les neutrophiles ne migrent plus (anti-inflammatoire). Le **Taxol** fait l'inverse : il **stabilise** les microtubules et empêche leur dépolymérisation. Le fuseau mitotique, qui doit être dynamique (instabilité dynamique), ne fonctionne plus : la cellule reste bloquée en mitose et meurt.", "pts": ["Colchicine : empêche la polymérisation", "Taxol : stabilise, empêche la dépolymérisation", "Le fuseau mitotique a besoin de l'instabilité dynamique", "Blocage en mitose des cellules qui se divisent"]}],
+/*FIN EXTRAS*/
   intro: "Les trois familles du cytosquelette : microtubules (dynamique, moteurs, cils), actine (polymérisation, myosines, phagocytose) et filaments intermédiaires (résistance mécanique, lamines).",
   source: "Biologie cellulaire, Pr Cosson, heures 10-11",
   themes: [

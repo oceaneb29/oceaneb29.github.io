@@ -1,4 +1,7 @@
 CHAPITRE({
+/*EXTRAS*/
+  cases: [{"id": "thal", "t": "matu", "title": "Anémie et mutation d'épissage", "text": "Un enfant d'origine méditerranéenne a une anémie sévère avec des globules rouges petits. On trouve une **β-thalassémie** due à une mutation qui crée un **nouveau site d'épissage** dans un intron du gène de la β-globine.", "q": "Comment une mutation dans un intron peut-elle empêcher la fabrication de la protéine ?", "answer": "Les introns sont retirés par le **splicéosome**, qui reconnaît des séquences précises aux bornes exon-intron (GU…AG). Une mutation qui crée un faux site fait **mal couper** l'ARN : un morceau d'intron reste dans l'ARNm, ce qui décale le cadre de lecture ou introduit un codon stop. Peu ou pas de β-globine normale n'est produite.", "pts": ["Le splicéosome reconnaît les sites d'épissage", "Nouveau site → épissage anormal", "ARNm anormal (cadre décalé, codon stop)", "β-globine absente ou réduite"]}],
+/*FIN EXTRAS*/
   intro: "Maturation et transport des ARNm, puis régulation de l'expression génique : coiffe 5', polyadénylation, épissage et épissage alternatif, rôle du CTD, export par les pores nucléaires, profils d'expression et transcriptome, stabilité des ARNm, ribonucléases et microARN.",
   source: "De l'ADN à la protéine, Pre Valentini, cours 6 « Maturation, transport et régulation »",
   themes: [

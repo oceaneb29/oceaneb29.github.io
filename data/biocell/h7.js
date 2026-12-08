@@ -1,4 +1,7 @@
 CHAPITRE({
+/*EXTRAS*/
+  cases: [{"id": "cftr", "t": "qualite", "title": "Mucoviscidose : une protéine retenue dans le RE", "text": "Un enfant a des infections pulmonaires répétées et un test de la sueur positif. Il porte la mutation **ΔF508** du canal chlore **CFTR**. La protéine est fabriquée, mais n'atteint pas la membrane.", "q": "Que lui arrive-t-il dans la cellule ?", "answer": "La protéine mutée est **mal repliée**. Le **contrôle de qualité du RE** (chaperons comme la calnexine et BiP) la retient, puis l'envoie à la **dégradation par le protéasome** (ERAD). Elle n'atteint jamais la membrane : le chlore n'est plus sécrété, le mucus s'épaissit. Des médicaments « correcteurs » aident la protéine à se replier et à passer le contrôle.", "pts": ["CFTR ΔF508 mal repliée", "Retenue par le contrôle de qualité du RE", "Dégradée par le protéasome (ERAD)", "Pas de canal Cl⁻ à la membrane"]}],
+/*FIN EXTRAS*/
   intro: "Ce qui se passe dans le RE et le Golgi : contrôle de qualité par les chaperonnes, signal KDEL et transport rétrograde, puis les deux modèles du Golgi (transport vésiculaire ou maturation des citernes).",
   source: "Biologie cellulaire, Pr Cosson, heure 7",
   themes: [

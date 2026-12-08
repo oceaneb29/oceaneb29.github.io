@@ -1,4 +1,7 @@
 CHAPITRE({
+/*EXTRAS*/
+  cases: [{"id": "recurrent", "t": "ant", "title": "Voix cassée après une opération de la thyroïde", "text": "Deux jours après l'ablation de sa thyroïde, une patiente a la **voix rauque** et se plaint de **fourmillements** autour de la bouche et dans les doigts.", "q": "Quelles structures voisines de la thyroïde ont pu être lésées ?", "answer": "Le **nerf laryngé récurrent** (branche du vague) passe en arrière de la thyroïde et innerve la plupart des muscles du **larynx** : sa lésion paralyse une corde vocale (voix rauque). Les **parathyroïdes**, collées à la face postérieure de la thyroïde, règlent la **calcémie** : leur lésion donne une **hypocalcémie** (fourmillements, crampes).", "pts": ["Nerf laryngé récurrent → voix rauque", "Parathyroïdes → hypocalcémie", "Toutes deux en arrière de la thyroïde"]}],
+/*FIN EXTRAS*/
   intro: "Le cou : limites et compartiments, pharynx (subdivisions, muscles, déglutition, anneau lymphoïde), larynx (cartilages, cordes vocales, innervation), thyroïde et ses rapports, région latérale (sterno-cléido-mastoïdien, scalènes, axe jugulo-carotidien, plexus cervical, nerf phrénique) et région nucale (atlas, axis, artères vertébrales).",
   source: "Anatomie, Dr Lamy, cours « Anatomie du cou »",
   themes: [

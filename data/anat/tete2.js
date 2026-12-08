@@ -1,4 +1,7 @@
 CHAPITRE({
+/*EXTRAS*/
+  cases: [{"id": "sinusite", "t": "nez", "title": "Douleur sous l'œil après un rhume", "text": "Après un rhume, une femme a une douleur sous l'œil droit qui augmente quand elle se penche en avant, et un écoulement nasal épais.", "q": "Quel sinus est probablement atteint, et pourquoi le rhume s'y est-il étendu ?", "answer": "Le **sinus maxillaire**, le plus grand, est creusé dans l'os maxillaire sous l'orbite. Les sinus sont des prolongements des cavités nasales tapissés de la **même muqueuse** et s'y drainent par de petits **ostia** sous les cornets. L'inflammation du rhume fait gonfler la muqueuse et bouche l'ostium : les sécrétions stagnent et s'infectent (**sinusite**).", "pts": ["Sinus maxillaire, sous l'orbite", "Même muqueuse que les cavités nasales", "Ostium bouché par l'inflammation", "Stase et infection : sinusite"]}],
+/*FIN EXTRAS*/
   intro: "La tête (2), les organes : cavité orale (palais, isthme du gosier, langue et goût, glandes salivaires), cavités nasales (cornets, méats, olfaction, sinus paranasaux), œil (orbite, globe, muscles extraoculaires, appareil lacrymal) et oreille (externe, moyenne, interne).",
   source: "Anatomie, Dr Lamy, cours « Anatomie de la tête (2) : organes de la tête »",
   themes: [

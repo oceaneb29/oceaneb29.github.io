@@ -1,4 +1,7 @@
 CHAPITRE({
+/*EXTRAS*/
+  cases: [{"id": "candida", "t": "humain", "title": "Muguet chez un patient sous corticoïdes inhalés", "text": "Un asthmatique utilise des corticoïdes inhalés sans se rincer la bouche. Il a des plaques blanches sur la langue qui se décollent : **candidose buccale** (muguet).", "q": "Pourquoi *Candida* devient-il pathogène ici, et comment le traiter ?", "answer": "*Candida albicans* est une **levure commensale** de la bouche et du tube digestif. Elle devient pathogène (**opportuniste**) quand les défenses locales baissent : corticoïdes, antibiotiques (qui détruisent les bactéries concurrentes), diabète, immunodépression. Traitement : un **antifongique** (souvent un azole, qui bloque la synthèse de l'**ergostérol** de la membrane fongique) et se rincer la bouche après l'inhalateur.", "pts": ["Candida = levure commensale", "Opportuniste quand l'immunité locale baisse", "Antifongique (azole : ergostérol)", "Prévention : rinçage de la bouche"]}],
+/*FIN EXTRAS*/
   intro: "Les mycètes (champignons) : des eucaryotes à paroi, levures, moisissures et dimorphes, modes de vie et reproduction, usages pour l'humain, pathogènes (Candida, Aspergillus, toxines) et traitements antifongiques.",
   source: "Microbiologie, Pr Brochet, cours 6a et notes 6b (mycologie)",
   themes: [

@@ -1,4 +1,7 @@
 CHAPITRE({
+/*EXTRAS*/
+  cases: [{"id": "scorbut", "t": "compo", "title": "Gencives qui saignent chez un marin", "text": "Un homme qui ne mange que des conserves depuis des mois a les gencives qui saignent, des ecchymoses et des plaies qui ne cicatrisent pas. Diagnostic : **scorbut**.", "q": "Pourquoi le manque de vitamine C fragilise-t-il les tissus ?", "answer": "La vitamine C est le cofacteur des **prolyl- et lysyl-hydroxylases**. Sans hydroxylation, les chaînes de **collagène** ne forment pas une **triple hélice stable** et sont mal réticulées. Le collagène des vaisseaux, de la peau et des gencives est fragile : saignements, mauvaise cicatrisation.", "pts": ["Vitamine C = cofacteur des hydroxylases", "Pas d'hydroxyproline : triple hélice instable", "Collagène fragile : vaisseaux, gencives, cicatrices"]}],
+/*FIN EXTRAS*/
   intro: "Le tissu conjonctif vu par la biologie cellulaire : fibroblastes, synthèse du collagène, fibres élastiques, protéoglycanes et acide hyaluronique, assemblage de la matrice, renouvellement et cellules souches mésenchymateuses, fonctions et pathologies (fibrose, cicatrice, transition épithélio-mésenchymateuse).",
   source: "Communications intercellulaires, Pr Wehrle-Haller, cours « Tissu conjonctif »",
   themes: [

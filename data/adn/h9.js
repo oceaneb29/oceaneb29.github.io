@@ -1,4 +1,7 @@
 CHAPITRE({
+/*EXTRAS*/
+  cases: [{"id": "prion", "t": "repli", "title": "Démence foudroyante", "text": "Une femme de 60 ans développe en quelques mois une démence, des myoclonies, puis décède. L'autopsie montre un cerveau « en éponge » : maladie de **Creutzfeldt-Jakob** (prion).", "q": "Comment une protéine peut-elle être « infectieuse » sans ADN ni ARN ?", "answer": "La protéine prion normale (PrPᶜ) a une forme riche en hélices α. La forme pathologique (PrPˢᶜ) est **mal repliée**, riche en **feuillets β**, et **induit le mauvais repliement** des protéines normales qu'elle touche. Elle forme des agrégats résistants au protéasome et aux protéases : les neurones meurent. La séquence est la même, seule la **conformation** change.", "pts": ["Même séquence, conformation différente", "Forme anormale riche en feuillets β", "Elle convertit les protéines normales", "Agrégats non dégradés → mort neuronale"]}],
+/*FIN EXTRAS*/
   intro: "Repliement, dégradation et fonction des protéines : repliement pendant la traduction, chaperons Hsp70 et Hsp60, ubiquitine (E1, E2, E3) et protéasome, PROTAC, sites de liaison et cofacteurs, hémoglobine et allostérie, phosphorylation, protéines médicaments.",
   source: "De l'ADN à la protéine, Pr Hartley, cours 9 « Repliement et fonction des protéines »",
   themes: [

@@ -18,13 +18,25 @@ La progression est gardée dans le navigateur (localStorage), sur chaque apparei
 
 ## Ajouter un chapitre
 
-1. Créer `data/<matiere>/<chapitre>.js` sur le modèle de `data/exemple/membrane.js`.
+1. Créer `data/<matiere>/<chapitre>.js` sur le modèle d'un chapitre existant.
 2. L'ajouter dans `data/matieres.js` avec son `nbQuestions`.
 
 Format d'une question QCM : `{ id, t, q, choices: [...], answer: 0 }` (ou `answer: [0, 2]` si plusieurs bonnes réponses), `expl` pour l'explication.
 Format d'une question ouverte : `{ id, t, q, pts: [...], model: "..." }`.
 
 Dans les textes : `**gras**`, `*italique*`.
+
+Compléments possibles dans un chapitre :
+- `figures: [{ id, t, title, svg | img, labels, caption, credit, noQuiz }]` : schéma SVG (étiquettes `<text data-l="i">`) ou image (`labels: [{x, y, text}]` en %). Avec 4 étiquettes ou plus, des questions « que désigne le repère ? » sont créées automatiquement.
+- `cases: [{ id, t, title, text, q, answer, pts }]` : cas cliniques, affichés dans Apprendre et ajoutés aux questions.
+- `clin: { idNotion: "texte" }` : encadré « En clinique » sous une notion.
+
+Les schémas et cas sont générés par les scripts du dossier `site-biomed-outils` (hors dépôt).
+
+## Examen blanc et révisions
+
+- `examen.html` : examen blanc configurable (poids par chapitre, types, sélection, chrono, correction à la fin, préréglages).
+- `examen.html?due=1` : questions à réviser aujourd'hui (répétition espacée : 0, 1, 3, 7, 16, 35 jours).
 
 ## Sur téléphone
 

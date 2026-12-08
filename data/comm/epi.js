@@ -1,4 +1,7 @@
 CHAPITRE({
+/*EXTRAS*/
+  cases: [{"id": "carcinome", "t": "fonc", "title": "Cancer du sein qui métastase", "text": "Une tumeur du sein (carcinome) a perdu l'expression de la **E-cadhérine** et a envahi les ganglions.", "q": "Pourquoi la perte de E-cadhérine favorise-t-elle l'invasion ?", "answer": "La E-cadhérine forme les **jonctions adhérentes** qui tiennent les cellules épithéliales ensemble et maintiennent leur **polarité**. Sans elle, les cellules se détachent, deviennent mobiles (transition épithélio-mésenchymateuse), traversent la **lame basale** et gagnent les vaisseaux : c'est le passage d'un carcinome *in situ* à un carcinome **invasif**.", "pts": ["E-cadhérine = jonctions adhérentes", "Perte : cellules détachées, mobiles", "Franchissement de la lame basale → invasion, métastases"]}],
+/*FIN EXTRAS*/
   intro: "Le tissu épithélial vu par la biologie cellulaire : où on le trouve, polarité et jonctions, lame basale, absence de vaisseaux, renouvellement par les cellules souches, fonctions (barrière, absorption, sécrétion, transport) et pathologies (métaplasie, dysplasie, carcinome).",
   source: "Communications intercellulaires, Pr Wehrle-Haller, cours « Tissu épithélial »",
   themes: [
