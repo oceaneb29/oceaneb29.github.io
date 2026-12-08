@@ -124,6 +124,11 @@ async function pageChapitre(){
   const crumbM=$("#crumbM"); crumbM.textContent=m.name; crumbM.href="matiere.html?m="+encodeURIComponent(m.id);
   $("#cTitle").textContent=cMeta.name; $("#cEyebrow").textContent=m.name; $("#cIntro").innerHTML=fmt(D.intro||cMeta.desc||"");
   if(D.source) $("#cSource").innerHTML=`<span class="label">Source</span>${fmt(D.source)}`;
+  const ISSUES="https://github.com/oceaneb29/oceaneb29.github.io/issues/new";
+  const issueUrl=(title,body)=>ISSUES+"?title="+encodeURIComponent(title)+"&body="+encodeURIComponent(body);
+  const chapLabel=`${m.name} › ${cMeta.name}`;
+  const chapRef=`Matière : ${m.name}\nChapitre : ${cMeta.name} (${m.id}/${cId})\nPage : ${location.href}\n\n`;
+  $("#cReport").innerHTML=`<a class="report" target="_blank" rel="noopener" href="${issueUrl("Erreur · "+chapLabel, chapRef+"Ce qui ne va pas :\n\nLa bonne réponse / correction :\n")}">⚠️ Signaler une erreur dans ce chapitre</a>`;
 
   let scores=store.get(m.id,cId);
   const themeOf=id=>THEMES.find(t=>t.id===id)||{name:"Général"};
@@ -243,7 +248,7 @@ async function pageChapitre(){
     if(!queue.length){box.innerHTML=`<p>Rien à revoir : toutes les questions ont au moins 3/4. Lance une série pour vérifier.</p>`;return;}
     if(qi>=queue.length){renderSessionEnd();return;}
     const q=queue[qi];
-    const head=`<div class="qmeta"><span>${esc(themeOf(q.t).name)}</span><span>Question ${qi+1} / ${queue.length}</span></div><p class="qtext">${fmt(q.q)}</p>`;
+    const head=`<div class="qmeta"><span>${esc(themeOf(q.t).name)}</span><span>Question ${qi+1} / ${queue.length} · <a class="report" target="_blank" rel="noopener" href="${issueUrl("Erreur question "+q.id+" · "+chapLabel, chapRef+"Question ("+q.id+") : "+String(q.q).replace(/<[^>]+>/g,"")+"\n\nCe qui ne va pas :\n\nLa bonne réponse :\n")}" title="Signaler une erreur dans cette question">⚠️ Signaler</a></span></div><p class="qtext">${fmt(q.q)}</p>`;
     if(q.choices) renderQcm(q,head); else renderOpen(q,head);
   }
   function nextBtn(){return `<div class="actions"><button class="btn" id="next">${qi+1<queue.length?"Question suivante":"Voir le résultat"}</button></div>`;}

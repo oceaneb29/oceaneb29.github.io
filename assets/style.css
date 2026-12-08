@@ -134,3 +134,4 @@ footer.foot{text-align:center;color:var(--muted);font-size:13px;padding:24px 16p
   nav.tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
   nav.tabs button{padding:10px 10px;white-space:nowrap}
 }
+a.report{color:var(--muted);text-decoration:none;font-size:13px}a.report:hover{color:var(--accent);text-decoration:underline}
