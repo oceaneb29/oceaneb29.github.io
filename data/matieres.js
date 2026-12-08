@@ -1,0 +1,372 @@
+/* Fichier généré : liste des matières et chapitres. */
+window.MATIERES = [
+  {
+    "id": "transport",
+    "name": "Transport membranaire",
+    "emoji": "🧪",
+    "color": "#0f7c74",
+    "desc": "Espaces liquidiens, canaux ioniques, pompes, transporteurs et eau (Pr Demaurex).",
+    "chapitres": [
+      {
+        "id": "tm1",
+        "name": "Membrane plasmique et espaces liquidiens",
+        "desc": "Règle 60-40-20, diffusion, Fick, Nernst.",
+        "nbQuestions": 11
+      },
+      {
+        "id": "tm2",
+        "name": "Canaux ioniques",
+        "desc": "Sélectivité, activation, loi d'Ohm, potentiel de repos et d'action.",
+        "nbQuestions": 13
+      },
+      {
+        "id": "tm3",
+        "name": "Pompes, transporteurs et eau",
+        "desc": "ATPases, GLUT, SGLT, échangeurs, osmose et aquaporines.",
+        "nbQuestions": 15
+      }
+    ]
+  },
+  {
+    "id": "biocell",
+    "name": "Biologie cellulaire",
+    "emoji": "🔬",
+    "color": "#3b6fd8",
+    "desc": "Microscopie, membranes, synthèse et triage des protéines, cytosquelette, cycle cellulaire (Pr Cosson).",
+    "chapitres": [
+      {
+        "id": "h1",
+        "name": "Observer la cellule",
+        "desc": "Microscopes, anticorps, fluorescence, GFP.",
+        "nbQuestions": 11
+      },
+      {
+        "id": "h3",
+        "name": "Les membranes biologiques",
+        "desc": "Lipides, bicouche, protéines, mosaïque fluide.",
+        "nbQuestions": 11
+      },
+      {
+        "id": "h5",
+        "name": "Synthèse, triage et sécrétion des protéines",
+        "desc": "Séquence signal, SRP, Golgi, glycosylation.",
+        "nbQuestions": 13
+      },
+      {
+        "id": "h7",
+        "name": "Transport et triage dans la voie de sécrétion",
+        "desc": "BiP, KDEL, modèles du Golgi.",
+        "nbQuestions": 10
+      },
+      {
+        "id": "h8",
+        "name": "Endocytose et lysosomes",
+        "desc": "Clathrine, récepteur au LDL, M6P.",
+        "nbQuestions": 13
+      },
+      {
+        "id": "h10",
+        "name": "Le cytosquelette",
+        "desc": "Microtubules, actine, filaments intermédiaires.",
+        "nbQuestions": 13
+      },
+      {
+        "id": "h12",
+        "name": "Mitose et apoptose",
+        "desc": "Phosphorylation, fuseau, caspases, Bcl-2.",
+        "nbQuestions": 11
+      },
+      {
+        "id": "h14",
+        "name": "Contrôle du cycle cellulaire et cancer",
+        "desc": "Cyclines, CDK, Rb, p53, oncogènes.",
+        "nbQuestions": 11
+      }
+    ]
+  },
+  {
+    "id": "biochimie",
+    "name": "Biochimie et métabolisme",
+    "emoji": "⚗️",
+    "color": "#c2410c",
+    "desc": "Bioénergétique, enzymes, glycolyse, Krebs, chaîne respiratoire, adaptation métabolique (Pr Maechler).",
+    "chapitres": [
+      {
+        "id": "b1",
+        "name": "Introduction et bioénergétique",
+        "desc": "ATP, ΔG°', ΔG, ΔG#, potentiel redox.",
+        "nbQuestions": 12
+      },
+      {
+        "id": "b3",
+        "name": "Enzymes 1 : réaction enzymatique",
+        "desc": "Michaelis-Menten, Km, inhibiteurs, allostérie.",
+        "nbQuestions": 13
+      },
+      {
+        "id": "b4",
+        "name": "Enzymes 2 : régulation et coenzymes",
+        "desc": "Réaction limitante, NAD, FAD, CoA.",
+        "nbQuestions": 12
+      },
+      {
+        "id": "b5",
+        "name": "Glycolyse",
+        "desc": "10 étapes, bilan, lactate, navettes.",
+        "nbQuestions": 13
+      },
+      {
+        "id": "b6",
+        "name": "Cycle de l'acide citrique et chaîne respiratoire",
+        "desc": "PDH, Krebs, Mitchell, 36-38 ATP.",
+        "nbQuestions": 14
+      },
+      {
+        "id": "b7",
+        "name": "Adaptation métabolique",
+        "desc": "Corps cétoniques, néoglucogenèse, jeûne.",
+        "nbQuestions": 11
+      }
+    ]
+  },
+  {
+    "id": "lipides",
+    "name": "Métabolisme lipidique",
+    "emoji": "🧈",
+    "color": "#a16207",
+    "desc": "Acides gras, β-oxydation, lipogenèse, triglycérides et lipoprotéines (Pr Maechler).",
+    "chapitres": [
+      {
+        "id": "l1",
+        "name": "Lipides et métabolisme des acides gras",
+        "desc": "β-oxydation, carnitine, QR, synthèse, ACC.",
+        "nbQuestions": 14
+      },
+      {
+        "id": "l2",
+        "name": "Métabolisme des triglycérides",
+        "desc": "Chylomicrons, lipoprotéines, lipases, fructose.",
+        "nbQuestions": 10
+      }
+    ]
+  },
+  {
+    "id": "microbio",
+    "name": "Microbiologie",
+    "emoji": "🦠",
+    "color": "#7c3aed",
+    "desc": "Bactéries, virus, parasites et champignons (Pr Brochet).",
+    "chapitres": [
+      {
+        "id": "m1",
+        "name": "Introduction à la microbiologie",
+        "desc": "Le monde microbien, histoire, classification.",
+        "nbQuestions": 14
+      },
+      {
+        "id": "m3",
+        "name": "Bactériologie",
+        "desc": "Structure, croissance, pathogenèse, antibiotiques.",
+        "nbQuestions": 14
+      },
+      {
+        "id": "m4",
+        "name": "Virologie",
+        "desc": "Virion, Baltimore, cycle viral, antiviraux.",
+        "nbQuestions": 13
+      },
+      {
+        "id": "m5",
+        "name": "Parasitologie",
+        "desc": "Cycles, Plasmodium, Toxoplasma, évasion immunitaire.",
+        "nbQuestions": 14
+      },
+      {
+        "id": "m6",
+        "name": "Mycologie",
+        "desc": "Levures, moisissures, mycoses, antifongiques.",
+        "nbQuestions": 13
+      }
+    ]
+  },
+  {
+    "id": "histo",
+    "name": "Histologie (TP)",
+    "emoji": "🔎",
+    "color": "#be185d",
+    "desc": "Tissus épithéliaux, conjonctifs, cartilage et os, avec les coupes du TP.",
+    "chapitres": [
+      {
+        "id": "te",
+        "name": "Tissus épithéliaux",
+        "desc": "Revêtement, glandes, coupes cuir chevelu, langue, intestin.",
+        "nbQuestions": 13
+      },
+      {
+        "id": "tc",
+        "name": "Tissus conjonctifs",
+        "desc": "Lâche, dense, adipeux, cartilage et os en bref.",
+        "nbQuestions": 11
+      },
+      {
+        "id": "os",
+        "name": "Cartilage et os",
+        "desc": "Ossification, os lamellaire, fracture, genou.",
+        "nbQuestions": 13
+      }
+    ]
+  },
+  {
+    "id": "comm",
+    "name": "Communication intercellulaire",
+    "emoji": "📡",
+    "color": "#0891b2",
+    "desc": "Signalisation, adhésion, tissus épithélial et conjonctif, muscles (Pr Carleton, Pr Wehrle-Haller, Dr König).",
+    "chapitres": [
+      {
+        "id": "s1",
+        "name": "Modes de communication",
+        "desc": "Directe, autocrine, paracrine, endocrine, NO, neurotransmetteurs.",
+        "nbQuestions": 11
+      },
+      {
+        "id": "s2",
+        "name": "Transduction du signal",
+        "desc": "GPCR, AMPc, PLC, IP3, choléra, RTK, Ras.",
+        "nbQuestions": 12
+      },
+      {
+        "id": "adh",
+        "name": "Molécules d'adhésion",
+        "desc": "Cadhérines, jonctions, connexines, intégrines.",
+        "nbQuestions": 13
+      },
+      {
+        "id": "epi",
+        "name": "Tissu épithélial",
+        "desc": "Polarité, lame basale, cellules souches, carcinome.",
+        "nbQuestions": 12
+      },
+      {
+        "id": "conj",
+        "name": "Tissu conjonctif",
+        "desc": "Collagène, élastine, protéoglycanes, fibrose.",
+        "nbQuestions": 12
+      },
+      {
+        "id": "muscle",
+        "name": "Contraction musculaire",
+        "desc": "Sarcomère, couplage, fibres, réflexe, cœur, lisse.",
+        "nbQuestions": 15
+      }
+    ]
+  },
+  {
+    "id": "adn",
+    "name": "ADN et protéines",
+    "emoji": "🧬",
+    "color": "#16a34a",
+    "desc": "De l'ADN à la protéine : réplication, génome, transcription, traduction, structure des protéines (Pr Andrey, Pre Valentini, Pr Hartley).",
+    "chapitres": [
+      {
+        "id": "a1",
+        "name": "Structure de l'ADN",
+        "desc": "Expériences clés, double hélice, génome humain.",
+        "nbQuestions": 13
+      },
+      {
+        "id": "a2",
+        "name": "Réplication de l'ADN",
+        "desc": "Meselson-Stahl, fourche, Okazaki, télomères, PCR.",
+        "nbQuestions": 15
+      },
+      {
+        "id": "a3",
+        "name": "Variabilité et ingénierie",
+        "desc": "Mutations, réparation, V(D)J, CRISPR.",
+        "nbQuestions": 14
+      },
+      {
+        "id": "v4",
+        "name": "Le génome",
+        "desc": "Contenu, évolution, chromatine.",
+        "nbQuestions": 13
+      },
+      {
+        "id": "v5",
+        "name": "ARN et transcription",
+        "desc": "Types d'ARN, polymérases, promoteurs, enhancers.",
+        "nbQuestions": 14
+      },
+      {
+        "id": "v6",
+        "name": "Maturation et régulation",
+        "desc": "Coiffe, poly(A), épissage, export, microARN.",
+        "nbQuestions": 14
+      },
+      {
+        "id": "h7",
+        "name": "La traduction",
+        "desc": "Code génétique, ARNt, ribosome.",
+        "nbQuestions": 12
+      },
+      {
+        "id": "h8",
+        "name": "Structure des protéines",
+        "desc": "Acides aminés, hélices, feuillets, quaternaire.",
+        "nbQuestions": 11
+      },
+      {
+        "id": "h9",
+        "name": "Repliement et fonction",
+        "desc": "Chaperons, protéasome, allostérie.",
+        "nbQuestions": 12
+      }
+    ]
+  },
+  {
+    "id": "anat",
+    "name": "Anatomie",
+    "emoji": "🦴",
+    "color": "#9333ea",
+    "desc": "Rachis et dos, membres, cou et tête (Dr Lamy, Pr Beaulieu).",
+    "chapitres": [
+      {
+        "id": "rachis",
+        "name": "Rachis et dos",
+        "desc": "Vertèbres, disques, courbures, muscles du dos.",
+        "nbQuestions": 14
+      },
+      {
+        "id": "ms",
+        "name": "Thorax et membre supérieur",
+        "desc": "Côtes, sternum, épaule, coude, main.",
+        "nbQuestions": 14
+      },
+      {
+        "id": "mi",
+        "name": "Bassin et membre inférieur",
+        "desc": "Os coxal, hanche, genou, cheville, pied.",
+        "nbQuestions": 14
+      },
+      {
+        "id": "cou",
+        "name": "Le cou",
+        "desc": "Pharynx, larynx, thyroïde, scalènes, atlas-axis.",
+        "nbQuestions": 14
+      },
+      {
+        "id": "tete1",
+        "name": "Tête : os, base du crâne, mastication",
+        "desc": "22 os, foramens, nerfs crâniens, ATM.",
+        "nbQuestions": 14
+      },
+      {
+        "id": "tete2",
+        "name": "Tête : organes",
+        "desc": "Bouche, nez, sinus, œil, oreille.",
+        "nbQuestions": 14
+      }
+    ]
+  }
+];

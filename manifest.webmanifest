@@ -1,0 +1,13 @@
+{
+  "name": "Mes révisions biomed",
+  "short_name": "Révisions",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f6f8",
+  "theme_color": "#0f7c74",
+  "icons": [
+    {"src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml"},
+    {"src": "assets/icon-180.png", "sizes": "180x180", "type": "image/png"},
+    {"src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}
