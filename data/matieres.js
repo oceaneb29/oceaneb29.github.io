@@ -370,6 +370,90 @@ window.MATIERES = [
     ]
   },
   {
+    "id": "genetique",
+    "name": "Génétique et génomique humaine",
+    "emoji": "🧬",
+    "color": "#c2417a",
+    "desc": "Génome, caryotype, variants, méiose, conséquences phénotypiques, hérédité monogénique et multifactorielle (C. Borel, M. Neerman-Arbez).",
+    "chapitres": [
+      {
+        "id": "g1",
+        "name": "Le génome et le caryotype",
+        "desc": "Taille du génome, caryotype, génome de référence, allèles et haplotypes.",
+        "nbQuestions": 13
+      },
+      {
+        "id": "g2",
+        "name": "Les types de variants",
+        "desc": "Aneuploïdies, UPD, translocations, CNV, indels, SNV, formule chromosomique.",
+        "nbQuestions": 16
+      },
+      {
+        "id": "g3",
+        "name": "Méiose et non-disjonction",
+        "desc": "Prophase I, recombinaison, brassage, erreurs de ségrégation.",
+        "nbQuestions": 18
+      },
+      {
+        "id": "g4",
+        "name": "Conséquences phénotypiques",
+        "desc": "Fréquence allélique, de novo, faux-sens, non-sens, cadre de lecture, épissage.",
+        "nbQuestions": 18
+      },
+      {
+        "id": "g5",
+        "name": "Variabilité et évolution",
+        "desc": "Sources de diversité, migrations, Néandertal, sélection, lactase.",
+        "nbQuestions": 11
+      },
+      {
+        "id": "g6",
+        "name": "Hérédité autosomique",
+        "desc": "Récessive, dominante, Hardy-Weinberg, mécanismes, pénétrance.",
+        "nbQuestions": 20
+      },
+      {
+        "id": "g7",
+        "name": "X, Y et mitochondries",
+        "desc": "Liée à l'X, inactivation, hémophilies, Y, ADN mitochondrial.",
+        "nbQuestions": 16
+      },
+      {
+        "id": "g8",
+        "name": "Traits complexes et maladies multifactorielles",
+        "desc": "Héritabilité, jumeaux, polygénie, risque de récurrence.",
+        "nbQuestions": 15
+      }
+    ]
+  },
+  {
+    "id": "pharmaco",
+    "name": "Pharmacologie",
+    "emoji": "💊",
+    "color": "#d9822b",
+    "desc": "Principes de base : du médicament à sa cible, pharmacocinétique et pharmacodynamie (Pre M. Besson).",
+    "chapitres": [
+      {
+        "id": "ph1",
+        "name": "Du médicament à l'élimination (ADME)",
+        "desc": "Voies, membranes, ionisation, CYP450, distribution, rein.",
+        "nbQuestions": 27
+      },
+      {
+        "id": "ph2",
+        "name": "Pharmacocinétique",
+        "desc": "Clairance, Vd, demi-vie, biodisponibilité, état d'équilibre, dose de charge.",
+        "nbQuestions": 19
+      },
+      {
+        "id": "ph3",
+        "name": "Pharmacodynamie",
+        "desc": "Récepteurs, EC50, Emax, antagonistes, effets indésirables, tolérance.",
+        "nbQuestions": 24
+      }
+    ]
+  },
+  {
     "id": "transversal",
     "name": "Questions de liaison",
     "emoji": "🔗",

@@ -1,0 +1,63 @@
+CHAPITRE({
+/*EXTRAS*/
+  orders: [{"id": "o-histoire", "t": "histoire", "title": "Remets les étapes de l'histoire de notre espèce dans l'ordre.", "steps": ["Apparition d'Homo sapiens en Afrique (~200 000 ans)", "Sortie d'Afrique (~60 000 ans)", "Rencontre avec Néandertal hors d'Afrique", "Arrivée en Europe (~50 000 ans)", "Pastoralisme et persistance de la lactase", "Notre époque : croissance démographique et variants rares"]}],
+  pairs: [{"id": "p-adapt", "title": "Adaptations", "items": [["Persistance de la lactase", "Pastoralisme, calcium, énergie"], ["Variants FADS", "Régime marin très gras des Inuits"], ["Variants néandertaliens de l'immunité", "Résistance aux pathogènes, allergies aujourd'hui"], ["HbS hétérozygote", "Résistance au paludisme"]]}],
+  mnemo: {"quatre": "**« D-R-G-F »** : **D**e novo (allèles), **R**ecombinaison (haplotypes), **G**amètes, **F**écondation."},
+/*FIN EXTRAS*/
+  intro: "Pourquoi nos génomes varient : variants de novo, recombinaison, gamétogenèse et fécondation, brassage des populations, migrations hors d'Afrique, héritage néandertalien, sélection et adaptation.",
+  source: "Génétique et génomique humaine, C. Borel (UNIGE), session 4",
+  themes: [
+    { id: "sources", name: "Sources de diversité", sub: "De novo, recombinaison, gamètes, fécondation." },
+    { id: "histoire", name: "Histoire des populations", sub: "Afrique, migrations, Néandertal." },
+    { id: "selection", name: "Sélection et adaptation", sub: "Positive, négative, équilibrante ; exemples." }
+  ],
+  terms: [
+    { id: "quatre", t: "sources", name: "4 paramètres biologiques de la diversité",
+      list: ["**Variants de novo** → nouveaux **allèles**", "**Recombinaisons méiotiques** → nouveaux **haplotypes**", "**Gamétogenèse** → gamètes portant des haplotypes différents", "**Fécondation** → rencontre **aléatoire** de deux génomes haploïdes, génome unique", "Amplifiée par le **brassage** au sein des populations et entre elles, dans l'espace et le temps"] },
+    { id: "blocs", t: "sources", name: "Blocs d'haplotypes et déséquilibre de liaison",
+      def: "Les recombinaisons se font surtout dans des **points chauds**. Entre eux, des **blocs** du génome sont transmis ensemble sur de nombreuses générations : leurs allèles sont en **déséquilibre de liaison (LD)**. Dans une population, un bloc n'existe qu'en quelques **haplotypes** (ex. 4 haplotypes pour un bloc)." },
+    { id: "freres", t: "sources", name: "Pourquoi frères et sœurs diffèrent",
+      def: "Chaque parent produit une **population de gamètes** tous différents (recombinaisons, ségrégation indépendante). À chaque fécondation, deux gamètes sont choisis au hasard : chaque enfant reçoit une combinaison unique." },
+    { id: "afrique", t: "histoire", name: "Diversité et origine africaine",
+      def: "**Homo sapiens** apparaît en **Afrique** il y a environ **200 000 ans**, en sort il y a environ **60 000 ans** et arrive en Europe vers **50 000 ans**. Les migrants n'ont emporté qu'**une partie** de la diversité : les variants hors d'Afrique sont surtout des **sous-ensembles** de ceux d'Afrique. Les génomes d'origine africaine portent donc **plus de variants** (SNV et indels) que ceux d'origine européenne (≈ 4-4,2 millions)." },
+    { id: "paabo", t: "histoire", name: "Paléogénétique",
+      def: "**Svante Pääbo**, prix Nobel de médecine **2022**, pour ses travaux sur les génomes d'**homininés éteints** (Néandertal, Denisova) et l'évolution humaine." },
+    { id: "neandertal", t: "histoire", name: "Héritage néandertalien",
+      def: "Rencontre hors d'Afrique (sud-ouest de l'Asie, Europe). Les populations d'origine **européenne et asiatique** ont environ **2-3 %** de leur génome venant de **Néandertal**. Certains de ces variants, dans des gènes de l'**immunité**, ont aidé à résister aux pathogènes locaux, mais aujourd'hui ils augmentent la susceptibilité aux **allergies**." },
+    { id: "lactase", t: "selection", name: "Persistance de la lactase",
+      def: "Normalement, la lactase s'éteint après la petite enfance. Des variants (région du gène **MCM6**, qui régule **LCT**) la maintiennent chez l'adulte : environ **1 adulte sur 3** dans le monde est **lactase persistant**. Avantages chez les peuples **pastoraux** : énergie (glucose), **calcium** (prévention du rachitisme au nord), eau et électrolytes non contaminés." },
+    { id: "fads", t: "selection", name: "Variants FADS chez les Inuits",
+      def: "Variants des **désaturases FADS1-3** (apparus il y a ~20 000 ans) qui réduisent la conversion des acides gras : **moins de lipides et de cholestérol** sanguins, permettant un régime très gras d'origine marine sans complications cardiovasculaires. Absents chez les personnes d'origine européenne." },
+    { id: "types-selection", t: "selection", name: "Types de sélection",
+      list: ["**Positive** : un variant avantageux augmente en fréquence et peut se **fixer** (nouveau ou préexistant, ou plusieurs variants qui agissent ensemble : sélection **polygénique**)", "**Équilibrante** : avantage à l'état **hétérozygote**, délétère à l'état homozygote (ex. drépanocytose et paludisme)", "**Négative** (purifiante) : un variant **délétère** tend à être **éliminé**"] },
+    { id: "prix", t: "selection", name: "Les maladies, prix de l'évolution",
+      list: ["Variants apparus au hasard ; s'ils ne sont pas corrigés, **~95 % sont neutres** (ils retracent les migrations)", "Certains donnent un **avantage** et sont sélectionnés", "Les délétères apparaissent puis disparaissent", "Une adaptation à un environnement peut devenir une **maladie** dans un environnement moderne (inadéquation)"] },
+    { id: "epoque", t: "selection", name: "Notre époque",
+      def: "Croissance démographique, migrations et environnement moderne : **augmentation des variants rares** et des **maladies multifactorielles**. Des changements environnementaux trop rapides ne laissent pas le temps de s'adapter génétiquement." }
+  ],
+  questions: [
+    { id: "q1", t: "sources", q: "Les nouveaux allèles apparaissent par :",
+      choices: ["des variants de novo", "la recombinaison", "la fécondation", "la ségrégation indépendante"], answer: 0 },
+    { id: "q2", t: "sources", q: "Les recombinaisons méiotiques créent surtout :",
+      choices: ["de nouveaux haplotypes", "de nouveaux allèles", "de nouveaux chromosomes", "des aneuploïdies"], answer: 0 },
+    { id: "q3", t: "sources", q: "Le déséquilibre de liaison :",
+      choices: ["concerne des allèles transmis ensemble dans un bloc", "est lié à la rareté des recombinaisons hors des points chauds", "signifie que deux gènes sont sur des chromosomes différents", "est une maladie"], answer: [0, 1] },
+    { id: "q4", t: "histoire", q: "Vrai ou faux (type K′) : les génomes d'origine africaine ont en moyenne plus de variants SNV et indels que les génomes d'origine européenne.",
+      choices: ["Vrai", "Faux"], answer: 0 },
+    { id: "q5", t: "histoire", q: "Quelle part du génome des populations européennes et asiatiques vient de Néandertal ?",
+      choices: ["2-3 %", "20-30 %", "0 %", "50 %"], answer: 0 },
+    { id: "q6", t: "histoire", q: "Homo sapiens est sorti d'Afrique il y a environ :",
+      choices: ["60 000 ans", "200 000 ans", "6000 ans", "2 millions d'années"], answer: 0 },
+    { id: "q7", t: "selection", q: "Avantages de la persistance de la lactase chez nos ancêtres pastoraux :",
+      choices: ["apport d'énergie (glucose)", "apport de calcium contre le rachitisme", "source d'eau non contaminée", "protection contre le paludisme"], answer: [0, 1, 2] },
+    { id: "q8", t: "selection", q: "Un avantage à l'état hétérozygote et un désavantage à l'état homozygote décrivent une sélection :",
+      choices: ["équilibrante", "positive", "négative", "neutre"], answer: 0 },
+    { id: "q9", t: "selection", q: "Les variants néandertaliens des gènes de l'immunité :",
+      choices: ["ont aidé à résister aux pathogènes", "augmentent aujourd'hui le risque d'allergies", "sont absents chez les Européens", "sont tous délétères"], answer: [0, 1] },
+    { id: "q10", t: "selection", q: "Environ quelle proportion des variants non corrigés sont neutres ?",
+      choices: ["95 %", "5 %", "50 %", "100 %"], answer: 0 },
+    { id: "q11", t: "sources", q: "Cite les 4 paramètres biologiques qui créent la diversité génétique humaine et ce que chacun apporte.",
+      pts: ["Variants de novo : nouveaux allèles", "Recombinaisons méiotiques : nouveaux haplotypes", "Gamétogenèse : gamètes aux haplotypes différents", "Fécondation : rencontre aléatoire de deux génomes haploïdes ; + brassage des populations"],
+      model: "Les variants de novo créent de nouveaux allèles. Les recombinaisons méiotiques réassocient ces allèles en nouveaux haplotypes. La gamétogenèse produit une population de gamètes tous différents. La fécondation réunit au hasard deux génomes haploïdes pour former un génome unique. Cette diversité est amplifiée par le brassage au sein des populations et entre elles, au fil des migrations et du temps." }
+  ]
+});
